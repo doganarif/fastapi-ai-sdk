@@ -286,3 +286,15 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ---
 
 <p align="center">Made with ❤️ for the FastAPI and AI community from Arif</p>
+
+<!-- arif-signature:start -->
+
+---
+
+Built by [Arif Dogan](https://arif.sh) - production AI and backend engineer.
+
+I help SaaS teams ship production AI features, fast backends, and reliable developer tools.
+
+[Work with me](https://arif.sh/work) | [Book a 30-min intro](https://calendar.superhuman.com/book/11SzDRA4zo8tuYoehO/A3kIl)
+
+<!-- arif-signature:end -->
