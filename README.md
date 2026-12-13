@@ -1,3 +1,5 @@
+![FastAPI AI SDK — Stream AI responses from FastAPI](https://raw.githubusercontent.com/doganarif/fastapi-ai-sdk/main/.github/cover.png)
+
 # FastAPI AI SDK
 
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
